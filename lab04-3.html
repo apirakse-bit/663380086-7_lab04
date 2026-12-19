@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile - Portfolio</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- Google Fonts (Prompt) -->
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Prompt', sans-serif;
+            background-color: #f8f9fa;
+            color: #333;
+        }
+        .hero-section {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 80px 0;
+        }
+        .profile-img {
+            width: 180px;
+            height: 180px;
+            object-fit: cover;
+            border: 5px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: none;
+            border-radius: 15px;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+        .section-title {
+            position: relative;
+            display: inline-block;
+            margin-bottom: 30px;
+            font-weight: 700;
+        }
+        .section-title::after {
+            content: '';
+            width: 50px;
+            height: 4px;
+            background-color: #2a5298;
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            border-radius: 2px;
+        }
+        .skill-badge {
+            font-size: 0.95rem;
+            padding: 8px 16px;
+            margin: 5px;
+            border-radius: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">MyProfile.</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#about">เกี่ยวกับฉัน</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#education">การศึกษา</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">ทักษะ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">ติดต่อ</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-section text-center">
+        <div class="container">
+            <!-- เปลี่ยน src เป็นชื่อไฟล์รูปโปรไฟล์ของคุณ -->
+            <img src="https://via.placeholder.com/180" alt="Profile Picture" class="rounded-circle profile-img mb-4">
+            <h1 class="display-5 fw-bold mb-2">สวัสดีครับ/ค่ะ /ฉันชื่อ [Apirak</h1>
+            <p class="lead mb-4 opacity-75">นักศึกษาสาขาgis /  | Web Developer</p>
+            <a href="#contact" class="btn btn-light btn-lg rounded-pill px-4 fw-semibold text-primary shadow-sm">
+                <i class="bi bi-envelope-fill me-2"></i>
+            </a>
+        </div>
+    </header>
+
+    <!-- About Me Section -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <div class="text-center">
+                <h2 class="section-title">เกี่ยวกับฉัน</h2>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <div class="card card-hover shadow-sm p-4 bg-white">
+                        <p class="mb-0 text-center fs-6 leading-relaxed">
+                            ฉันเป็นนักศึกษาที่มีความสนใจด้านการพัฒนาเว็บไซต์และการเขียนโปรแกรม
+                            ชอบเรียนรู้เทคโนโลยีใหม่ๆ อยู่เสมอ เช่น HTML, CSS, JavaScript, jQuery และ Bootstrap
+                            เพื่อนำมาสร้างสรรค์เว็บแอปพลิเคชันที่สวยงามและใช้งานง่าย
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education & Info Section -->
+    <section id="education" class="py-5 bg-white">
+        <div class="container">
+            <div class="text-center">
+                <h2 class="section-title">ประวัติการศึกษา</h2>
+            </div>
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-5">
+                    <div class="card card-hover shadow-sm h-100 p-4 border-start border-4 border-primary">
+                        <h5 class="fw-bold text-primary"><i class="bi bi-mortarboard-fill me-2"></i>ระดับปริญญาตรี</h5>
+                        <p class="mb-1 fw-semibold">มหาวิทยาลัยขอนแก่น (Khon Kaen University)</p>
+                        <p class="text-muted small mb-0">คณะวิทยาศาสตร์ / วิทยาลัยการคอมพิวเตอร์ | ปัจจุบัน</p>
+                    </div>
+                </div>
+                <div class="col-md-5">
+                    <div class="card card-hover shadow-sm h-100 p-4 border-start border-4 border-success">
+                        <h5 class="fw-bold text-success"><i class="bi bi-book-fill me-2"></i>ระดับมัธยมศึกษาตอนปลาย</h5>
+                        <p class="mb-1 fw-semibold">โรงเรียน </p>
+                        <p class="text-muted small mb-0">แผนการเรียนวิทย์-คณิต | สำเร็จการศึกษาปี 256X</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-5">
+        <div class="container text-center">
+            <h2 class="section-title">ทักษะ (Skills)</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <span class="badge bg-primary skill-badge">HTML5</span>
+                    <span class="badge bg-info text-dark skill-badge">CSS3</span>
+                    <span class="badge bg-warning text-dark skill-badge">JavaScript</span>
+                    <span class="badge bg-success skill-badge">jQuery</span>
+                    <span class="badge bg-purple text-white skill-badge" style="background-color: #6f42c1;">Bootstrap 5</span>
+                    <span class="badge bg-dark skill-badge">Git & GitHub</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5 bg-white">
+        <div class="container text-center">
+            <h2 class="section-title">ช่องทางติดต่อ</h2>
+            <div class="row justify-content-center g-3 mt-2">
+                <div class="col-md-4">
+                    <div class="p-3 border rounded-3 bg-light">
+                        <i class="bi bi-envelope text-primary fs-3"></i>
+                        <p class="mb-0 mt-2 fw-semibold">Email</p>
+                        <small class="text-muted">yourname@kkumail.com</small>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-3 border rounded-3 bg-light">
+                        <i class="bi bi-telephone text-success fs-3"></i>
+                        <p class="mb-0 mt-2 fw-semibold">เบอร์โทรศัพท์</p>
+                        <small class="text-muted">08X-XXX-XXXX</small>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-3 border rounded-3 bg-light">
+                        <i class="bi bi-github text-dark fs-3"></i>
+                        <p class="mb-0 mt-2 fw-semibold">GitHub / Facebook</p>
+                        <small class="text-muted">github.com/yourusername</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-3">
+        <div class="container">
+            <small>&copy; 2026 My Profile - จัดทำด้วย Bootstrap 5</small>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
